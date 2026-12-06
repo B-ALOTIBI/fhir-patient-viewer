@@ -8,14 +8,6 @@ A Python desktop app (Tkinter) and command-line tool that browse patients on a F
 
 It targets the public [HAPI FHIR test server](https://hapi.fhir.org/baseR4) (FHIR R4) by default. Any FHIR R4 server can be used with `--server` on the command line.
 
-<!-- SCREENSHOTS: save the images in docs/screenshots/ with these names, then delete this line and the two comment markers.
-## Screenshots
-
-| Patient record | Find patients with data | Data quality report |
-|---|---|---|
-| ![A patient record](docs/screenshots/record.png) | ![Find results with flagged rows](docs/screenshots/find.png) | ![The data quality report](docs/screenshots/quality.png) |
--->
-
 ## What it does
 
 - **Search** patients by name.
